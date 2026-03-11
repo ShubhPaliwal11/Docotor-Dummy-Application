@@ -1,0 +1,30 @@
+SAMPLE MEDICAL DOCUMENT
+=======================
+
+Patient Information:
+Name: John Doe
+ID: MD001234
+Date of Birth: 01/15/1980
+Date of Visit: February 26, 2026
+
+Medical Report:
+--------------
+Chief Complaint: Routine checkup
+Physical Examination: Normal
+Vital Signs:
+- Blood Pressure: 120/80 mmHg
+- Heart Rate: 72 bpm
+- Temperature: 98.6°F
+- Respiratory Rate: 16/min
+
+Diagnosis: Healthy
+Recommendations: 
+- Continue regular exercise
+- Maintain healthy diet
+- Schedule next appointment in 6 months
+
+Doctor: Dr. Smith
+License: MD123456
+Signature: ________________
+
+Note: This is a sample document. Replace sample_document.pdf in the assets folder with your actual PDF file.
